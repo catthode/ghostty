@@ -4,6 +4,8 @@
 
 A true-black Ghostty theme with white phosphor text, an amber cursor, warm highlights, and Catthode's complete ANSI palette.
 
+![Catthode theme running in Ghostty with a synthetic ANSI palette test](assets/catthode-ghostty.png)
+
 ## Install from GitHub
 
 ```sh
@@ -41,6 +43,8 @@ programs.ghostty.settings.theme = "Catthode";
 ## Distribution
 
 Ghostty does not have a separate theme store. Catthode is intentionally distributed from this Catthode-owned GitHub repository and is not submitted to an unrelated theme collection.
+
+The screenshot above was captured in Ghostty 1.3.1 using synthetic terminal content. It contains no username, filesystem location, command history, or personal media.
 
 ## Remove
 
