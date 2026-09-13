@@ -38,9 +38,9 @@ xdg.configFile."ghostty/themes/Catthode".source =
 programs.ghostty.settings.theme = "Catthode";
 ```
 
-## Discovery
+## Distribution
 
-Ghostty does not have a separate theme store. It loads custom themes from `~/.config/ghostty/themes` and ships a collection of bundled themes. Catthode is also proposed for that bundled ecosystem through [iTerm2-Color-Schemes #741](https://github.com/mbadolato/iTerm2-Color-Schemes/pull/741).
+Ghostty does not have a separate theme store. Catthode is intentionally distributed from this Catthode-owned GitHub repository and is not submitted to an unrelated theme collection.
 
 ## Remove
 
