@@ -18,6 +18,8 @@ Add this line to `~/.config/ghostty/config`:
 theme = Catthode
 ```
 
+If you do not already have a Ghostty configuration, the repository's `config` file contains this setting and can be linked directly.
+
 Ghostty reloads its configuration with `Cmd+Shift+,` on macOS and `Ctrl+Shift+,` on Linux.
 
 ## Nix
