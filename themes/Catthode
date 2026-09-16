@@ -20,3 +20,4 @@ cursor-color = #ff9e3b
 cursor-text = #000000
 selection-background = #2d2d2d
 selection-foreground = #ffffff
+split-divider-color = #2d2d2d

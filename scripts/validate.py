@@ -11,6 +11,7 @@ REQUIRED_KEYS = {
     "cursor-text",
     "selection-background",
     "selection-foreground",
+    "split-divider-color",
 }
 
 
