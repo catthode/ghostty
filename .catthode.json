@@ -1,5 +1,15 @@
 {
   "name": "Ghostty",
-  "icon": "fa-solid fa-terminal",
-  "description": "Native Catthode color theme for the Ghostty terminal."
+  "description": "Native true-black terminal theme with an amber cursor and complete ANSI palette.",
+  "keywords": "ghostty terminal emulator macos linux",
+  "icon": {
+    "svg": {
+      "viewBox": "0 0 384 512",
+      "path": "M192 0C86 0 0 86 0 192v288c0 18 21 27 34 15l30-28 39 38c12 12 33 12 45 0l44-43 44 43c12 12 33 12 45 0l39-38 30 28c13 12 34 3 34-15V192C384 86 298 0 192 0zM96 208a32 32 0 1 0 64 0a32 32 0 1 0-64 0zM224 208a32 32 0 1 0 64 0a32 32 0 1 0-64 0z",
+      "fillRule": "evenodd"
+    }
+  },
+  "install": {
+    "text": "theme = Catthode"
+  }
 }
